@@ -4,6 +4,11 @@
 //  Score, stats, chem-lock doors, saving, achievements.
 //  This is the ONLY file with top-level code (the last line).
 // =====================================================================
+Analytics.init()
+Sound.init()
+Fx.init()
+Gameplay.init()
+Game.boot()
 namespace Game {
     export const PLAY = 1
     export const PAUSED = 2
@@ -234,4 +239,3 @@ namespace Game {
     }
 }
 
-Game.boot()

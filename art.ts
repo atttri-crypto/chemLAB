@@ -116,7 +116,7 @@ namespace Art {
         t.glass = [[C.Green, C.Yellow, C.Pink, C.LBlue], [C.Red, C.Orange, C.Yellow, C.Green], [C.Teal, C.Pink, C.Yellow, C.LBlue]][level]
         th = t
         buildTiles()
-        buildBackground(level)
+        Scenery.build(level)
         recolorThemed()
     }
 

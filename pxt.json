@@ -1,5 +1,5 @@
 {
-    "name": "test",
+    "name": "chemLAB #2 - Copy",
     "description": "",
     "dependencies": {
         "device": "*"
@@ -13,7 +13,12 @@
         "entities.ts",
         "levels.ts",
         "player.ts",
-        "ui.ts"
+        "ui.ts",
+        "analytics.ts",
+        "sound.ts",
+        "scenery.ts",
+        "gameplay.ts",
+        "fx.ts"
     ],
     "testFiles": [
         "test.ts"
